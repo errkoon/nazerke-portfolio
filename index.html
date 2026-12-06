@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazerke Abdykhalyk</title>
+<meta name="description" content="">
+<link rel="preload" href="assets/fonts/YesevaOne.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#hero" data-i18n="name"></a>
+  <button class="burger" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu">Menu</button>
+  <nav id="nav" data-i18n-aria="menu">
+    <a class="nav-about" href="#about" data-i18n="nav_about"></a>
+    <a class="nav-education" href="#education" data-i18n="nav_edu"></a>
+    <a class="nav-project" href="#project" data-i18n="nav_project"></a>
+    <a class="nav-skills" href="#skills" data-i18n="nav_skills"></a>
+    <a class="nav-life" href="#life" data-i18n="nav_life"></a>
+    <a class="nav-contact" href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="kk" lang="kk">KZ</button><button data-lang="ru" lang="ru">RU</button><button data-lang="en" lang="en">EN</button>
+  </div>
+</header>
+<main id="main">
+<section id="hero" class="hero">
+  <div class="hero-text">
+    <p class="role" data-i18n="hero_role"></p>
+    <h1 data-i18n="name"></h1>
+    <span class="rule" aria-hidden="true"></span>
+  </div>
+  <figure class="hero-photo"><span class="glow" aria-hidden="true"></span><img src="assets/images/nazerke-bench.jpg" width="900" height="1350" data-i18n-alt="alt_bench" alt=""></figure>
+</section>
+
+<section class="profile-strip">
+  <svg class="profile-mark" viewBox="0 0 240 174" role="img" aria-label="KBTU" xmlns="http://www.w3.org/2000/svg">
+    <g fill="currentColor">
+      <path d="M30 27h180v10H30zM18 42h204v7H18zM25 50h17v55H25zM198 50h17v55h-17zM45 50h150v8H45zM45 58h8v48h-8zM67 58h8v48h-8zM89 58h8v48h-8zM111 58h8v48h-8zM133 58h8v48h-8zM155 58h8v48h-8zM177 58h8v48h-8zM16 108h208v8H16z"/>
+      <path d="M48 21h144v6H48zM58 14h124v7H58z"/>
+    </g>
+    <text x="120" y="164" text-anchor="middle" fill="currentColor" font-family="Georgia,serif" font-size="43" font-weight="700" letter-spacing="3">KBTU</text>
+  </svg>
+  <div><strong data-i18n="profile_title"></strong><p data-i18n="profile_desc"></p></div>
+</section>
+
+<section id="about" class="split">
+  <h2 data-i18n="about_title"></h2>
+  <div><p data-i18n="about_text"></p>
+    <div class="trio">
+      <figure><img loading="lazy" src="assets/images/nazerke-lamp.jpg" width="700" height="1050" data-i18n-alt="alt_lamp" alt=""></figure>
+      <figure><img loading="lazy" src="assets/images/nazerke-canyon.jpg" width="700" height="1050" data-i18n-alt="alt_canyon" alt=""></figure>
+      <figure><img loading="lazy" src="assets/images/nazerke-fountain.jpg" width="700" height="1050" data-i18n-alt="alt_fountain" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="split">
+  <h2 data-i18n="edu_title"></h2>
+  <div>
+    <ol class="timeline education-timeline">
+      <li class="education-item education-no-logo"><div class="education-copy"><h3 data-i18n="edu1"></h3><p data-i18n="edu1d"></p></div></li>
+      <li class="education-item"><div class="education-logo-wrap"><img class="education-logo dostyq-logo" src="assets/images/education/dostyq-logo.webp" alt="Dostyq School logo" loading="lazy"></div><div class="education-copy"><h3 data-i18n="edu2"></h3><p data-i18n="edu2d"></p></div></li>
+      <li class="education-item"><div class="education-logo-wrap"><img class="education-logo kbtu-logo" src="assets/images/education/kbtu-logo.webp" alt="KBTU logo" loading="lazy"></div><div class="education-copy"><h3 data-i18n="edu3"></h3><p data-i18n="edu3d"></p></div></li>
+    </ol>
+    
+    <h3 data-i18n="crs_title"></h3><p class="note" data-i18n="crs_note"></p>
+    <div class="course-legend"><span class="legend-done" data-i18n="status_done"></span><span class="legend-current" data-i18n="status_current"></span><span class="legend-next" data-i18n="status_next"></span></div><div class="courses">
+      <div><h4 data-i18n="y1_title"></h4><ul data-list="y1_list"></ul></div>
+      <div><h4 data-i18n="y2_title"></h4><ul data-list="y2_list"></ul></div>
+      <div class="now"><h4 data-i18n="y3_title"></h4><ul data-list="y3_list"></ul></div>
+      <div class="upcoming"><h4 data-i18n="y4_title"></h4><ul data-list="y4_list"></ul></div>
+    </div>
+    <h3 data-i18n="areas_title"></h3><p class="note" data-i18n="areas_note"></p>
+    <ul class="areas" data-list="areas_list"></ul>
+  </div>
+</section>
+
+<section id="project" class="split">
+  <h2 data-i18n="proj_title"></h2>
+  <div>
+    <p data-i18n="proj_desc"></p>
+    <div class="project-grid" id="project-grid"></div>
+  </div>
+</section>
+<dialog class="project-dialog" id="project-dialog">
+  <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
+  <div id="dialog-content"></div>
+</dialog>
+
+<section id="skills" class="split">
+  <h2 data-i18n="skills_title"></h2>
+  <div>
+    <h3 data-i18n="skills_a"></h3><ul class="chips" data-list="skills_a_list"></ul>
+    <h3 data-i18n="skills_b"></h3><ul class="chips" data-list="skills_b_list"></ul>
+    <h3 data-i18n="lang_title"></h3><ul class="chips" data-list="lang_list"></ul>
+  </div>
+</section>
+
+<section id="life" class="split">
+  <h2 data-i18n="life_title"></h2>
+  <div>
+    <h3 data-i18n="goals_title"></h3><p data-i18n="goals_text"></p>
+    <h3 data-i18n="hobby_title"></h3><ul class="chips" data-list="hobby_list"></ul>
+    <div class="shade-card"><img class="shade-logo" src="assets/images/shade-logo.webp" alt="Shade Creative People Club logo" loading="lazy"><div><h3 data-i18n="shade_title"></h3><p data-i18n="shade_text"></p></div></div>
+  </div>
+</section>
+
+<section id="contact" class="split">
+  <h2 data-i18n="contact_title"></h2>
+  <div>
+    <p data-i18n="contact_text"></p>
+    <p class="links"><a href="mailto:abdykhalyk00@mail.ru">Email</a><a href="https://github.com/errkoon" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/nazerke-abdykhalyk-9773163b2/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <h3 data-i18n="privacy_title"></h3><p class="note" data-i18n="privacy_text"></p>
+  </div>
+</section>
+</main>
+<footer><p data-i18n="footer"></p></footer>
+<noscript><p style="padding:1rem;color:#F2E9DA">Nazerke Abdykhalyk — KBTU, Information Systems. Please enable JavaScript. / Пожалуйста, включите JavaScript.</p></noscript>
+<script src="js/main.js"></script>
+</body>
+</html>
