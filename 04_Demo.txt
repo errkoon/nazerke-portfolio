@@ -1,0 +1,20 @@
+Student: Nazerke Abdykhalyk
+Project: Personal Portfolio Website
+
+GitHub Repository: https://github.com/errkoon/nazerke-portfolio
+Live Website (InfinityFree): https://nazerke.infy.click/ 
+Additional Preview (Netlify): https://nazerke-abdykhalyk.netlify.app/
+
+Final Commit ID
+99abacddce4d65139b62ed5c5f62fadebfc020ea
+
+Launch Date
+December 6, 2026
+
+Test Credentials
+No login or authentication is required.
+
+Known Limitations
+The website uses static HTML, CSS, and JavaScript; no backend or database is implemented.
+Contact is provided through email and external profile links; there is no contact form.
+A browser security warning was observed on some mobile devices, although the website opened on desktop.
